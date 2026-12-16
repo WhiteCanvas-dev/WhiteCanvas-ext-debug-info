@@ -1,0 +1,28 @@
+<div class="dbg">
+  <p class="dbg__lead" id="dbg-lead"></p>
+  <div class="dbg__body">
+    <pre class="dbg__text" id="dbg-text" tabindex="0"></pre>
+    <aside class="dbg__image" aria-labelledby="dbg-image-title">
+      <h2 class="dbg__image-title" id="dbg-image-title"></h2>
+      <div class="dbg__canvas-box"><canvas class="dbg__canvas" id="dbg-canvas" hidden></canvas></div>
+      <p class="dbg__image-note" id="dbg-image-note"></p>
+      <div class="dbg__level">
+        <span class="dbg__level-label" id="dbg-level-label"></span>
+        <div class="dbg__seg" role="group" aria-labelledby="dbg-level-label">
+          <button class="dbg__seg-btn" type="button" data-level="strong"></button>
+          <button class="dbg__seg-btn" type="button" data-level="weak"></button>
+          <button class="dbg__seg-btn" type="button" data-level="none"></button>
+        </div>
+      </div>
+      <div class="dbg__image-actions">
+        <button class="dbg__btn" id="dbg-save-image" type="button" disabled></button>
+        <button class="dbg__btn" id="dbg-copy-image" type="button" disabled></button>
+      </div>
+    </aside>
+  </div>
+  <div class="dbg__foot">
+    <span class="dbg__status" id="dbg-status" role="status"></span>
+    <button class="dbg__btn" id="dbg-close" type="button"></button>
+    <button class="dbg__btn dbg__btn--primary" id="dbg-copy" type="button"></button>
+  </div>
+</div>

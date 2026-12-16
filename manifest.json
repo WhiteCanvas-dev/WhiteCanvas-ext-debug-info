@@ -1,0 +1,22 @@
+{
+  "id": "debug-info",
+  "name": "Debug Info",
+  "nameKey": "debugInfo.manifest.name",
+  "description": "不具合の報告用に、メディアの記録・実際のファイル・サムネイル・表示の設定をまとめてコピーできます。ファイル名やパスは入りません。",
+  "descriptionKey": "debugInfo.manifest.description",
+  "author": "WhiteCanvas Dev",
+  "version": "0.2.0",
+  "minAppVersion": "0.1.5",
+  "type": "plugin",
+  "permissions": ["media:read", "ffmpeg:exec", "tabs:read", "env:read"],
+  "entry": "plugins/main.js",
+  "hooks": ["app-started", "debug-info:show"],
+  "provides": ["debugInfo.build"],
+  "pages": {
+    "report": { "html": "pages/report.html", "js": "pages/report.js", "css": "pages/report.css" }
+  },
+  "locales": { "ja": "locales/ja.json", "en": "locales/en.json" },
+  "group": "tools",
+  "tags": ["debug", "report", "diagnostics", "support"],
+  "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"4\" width=\"14\" height=\"17\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M9 4.5V3h6v1.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M8.5 10h7M8.5 13.5h7M8.5 17h4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>"
+}
