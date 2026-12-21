@@ -4,6 +4,8 @@
 
 Copies a summary of a media item for bug reports, so you do not have to answer questions one by one.
 
+![The Debug Info dialog with the report text and a coarsely pixelated picture of how the item looks in the list](docs/screenshot.webp)
+
 ## How to use
 
 1. Right-click an item in the list and choose **Copy debug info…**.

@@ -5,7 +5,7 @@
   "description": "不具合の報告用に、メディアの記録・実際のファイル・サムネイル・表示の設定をまとめてコピーできます。ファイル名やパスは入りません。",
   "descriptionKey": "debugInfo.manifest.description",
   "author": "WhiteCanvas Dev",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "minAppVersion": "0.1.5",
   "type": "plugin",
   "permissions": ["media:read", "ffmpeg:exec", "tabs:read", "env:read"],
